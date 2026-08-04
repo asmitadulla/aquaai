@@ -8,7 +8,7 @@ AquaAI is a Chrome extension that estimates the water and energy cost of AI prom
 
 ## Project status
 
-🚧 In active development. Core prompt analyzer and extension UI are in progress.
+In active development. Core prompt analyzer and extension UI are in progress.
 
 ---
 
